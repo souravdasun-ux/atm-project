@@ -1,0 +1,5 @@
+pyttsx3
+SpeechRecognition
+requests
+google-generativeai
+pyaudio
